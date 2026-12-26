@@ -12,7 +12,7 @@ I build web applications with a focus on security, and I work on computer vision
 | **[Aegis: Secure Access Portal](https://github.com/BitBandit007/Aegis-Secure-Portal)** | Login portal with two-factor authentication, account lockout, CSRF/XSS/SQL injection defences and an admin dashboard. 14 end-to-end security tests. Team of 2. | Node.js, Express, SQLite, EJS |
 | **[Whac-A-Mole](https://github.com/BitBandit007/Whac_A_Mole)** | Arcade game where every pixel is drawn by hand-written graphics algorithms, with live image-processing effects. I worked on the game engine, board, entities, HUD and graphics algorithms. Team of 2. | Python, NumPy, pygame |
 | **[Customer Retention Mining](https://github.com/BitBandit007/Customer-Retention-Mining)** | Combines market basket analysis with churn prediction on 541,909 retail transactions. Best model: Random Forest, ROC-AUC 0.75. Team of 5. | Python, scikit-learn, mlxtend |
-| **ApartMate** | Apartment rental and management app for landlords and tenants. Team of 5. | Flutter, Firebase |
+| **[Apartment Management System](https://github.com/BitBandit007/apartmate)** | Desktop app for managing renters, bills and complaints, with a Flutter and Firebase mobile version (not public yet). Team of 5. | Java Swing, MySQL |
 
 ## Skills
 
@@ -29,4 +29,4 @@ Researching how to detect AI-generated images, including those from generators t
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mdmohaiminmahin7000) · s.mohaiminmahin@gmail.com
+[Portfolio](https://bitbandit007.github.io/Mahin_CV_Web/) · [LinkedIn](https://www.linkedin.com/in/mdmohaiminmahin7000) · s.mohaiminmahin@gmail.com
