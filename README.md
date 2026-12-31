@@ -1,6 +1,6 @@
 # Hi, I'm Md. Mohaimin Mahin
 
-Final-year Computer Science & Engineering student at BUBT, Dhaka (CGPA 3.73/4.00). Coursework is complete and my thesis defence is next. I also have a Diploma in CSE and CCNA industrial training.
+Final-year Computer Science & Engineering student at BUBT, Dhaka (CGPA 3.75/4.00). Coursework is complete and my thesis defence is next. I also have a Diploma in CSE and CCNA industrial training.
 I solve problems, study data structures and algorithms, and build projects with the help of AI coding tools.
 
 **Looking for:** trainee, internship or junior roles in software, web or IT. Dhaka or remote.
